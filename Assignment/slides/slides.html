@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LankaPaddy Advisor — slides</title>
+  <style>
+    :root { --g:#2f6b3a; --ink:#1c2a1a; --muted:#5c6b57; --paper:#f4f0e4; }
+    html,body { margin:0; height:100%; font-family: Georgia, "Iowan Old Style", serif; background:#1c2a1a; color:var(--ink); }
+    .deck { height:100%; }
+    section {
+      display:none; height:100%; padding:7vh 9vw; box-sizing:border-box;
+      background: var(--paper); flex-direction:column; justify-content:center;
+    }
+    section.on { display:flex; }
+    .kicker { color:var(--g); letter-spacing:.14em; text-transform:uppercase; font-size:.85rem; margin:0 0 .6rem; }
+    h1 { font-size:3rem; margin:0 0 .6rem; }
+    h2 { font-size:2.1rem; margin:0 0 1rem; }
+    p, li { font-size:1.35rem; line-height:1.45; color:var(--ink); }
+    .muted { color:var(--muted); }
+    ul { margin:.2rem 0 0 1.2rem; }
+    table { border-collapse:collapse; font-size:1.15rem; }
+    td, th { text-align:left; padding:.35rem .7rem .35rem 0; vertical-align:top; }
+    th { color:var(--g); font-weight:700; }
+    .footer { position:fixed; bottom:1.2rem; right:2rem; color:#d9e6d4; font-size:.85rem; font-family:sans-serif; }
+    code { font-family: Consolas, monospace; font-size:.9em; }
+  </style>
+</head>
+<body>
+<div class="deck">
+  <section class="on">
+    <p class="kicker">IT 5402 / IT 5422 · Semantic Web and Ontological Engineering</p>
+    <h1>LankaPaddy Advisor</h1>
+    <p>An application ontology for Sri Lankan paddy farmers:<br>variety recommendation, symptom diagnosis, treatment advice.</p>
+    <p class="muted">Tharushi Rachel · August 2026</p>
+  </section>
+
+  <section>
+    <p class="kicker">Problem</p>
+    <h2>Why a local application ontology?</h2>
+    <ul>
+      <li>Keyword search cannot tell blast lesions from hopperburn.</li>
+      <li>A DOA officer needs <em>explanations</em> (variety × zone × season), not a black-box score.</li>
+      <li>Lecture 10: prefer an <strong>application ontology</strong> in a <strong>Sri Lankan</strong> domain.</li>
+    </ul>
+  </section>
+
+  <section>
+    <p class="kicker">Competency questions</p>
+    <h2>What must the knowledge base answer?</h2>
+    <ul>
+      <li>Which RRDI varieties for Dry Zone Maha?</li>
+      <li>Diamond-leaf lesion + neck rot → which disease, which treatment?</li>
+      <li>Which plots are in North Central Province? (not asserted directly)</li>
+      <li>Which neighbouring plot is at risk if blast is found?</li>
+    </ul>
+  </section>
+
+  <section>
+    <p class="kicker">TBox</p>
+    <h2>Primitive vs defined classes</h2>
+    <table>
+      <tr><th>Primitive</th><td>Farmer, PaddyPlot, RiceVariety, Symptom, Disorder…</td></tr>
+      <tr><th>Defined</th><td><code>MahaDryZoneVariety ≡ RiceVariety ⊓ ∃recommendedFor.{DryZone} ⊓ ∃suitedToSeason.{Maha}</code></td></tr>
+      <tr><th></th><td><code>BlastAffectedPlot ≡ PaddyPlot ⊓ ∃hasDisorder.{RiceBlast}</code></td></tr>
+      <tr><th></th><td><code>HighRiskDryZonePlot ≡ PaddyPlot ⊓ ∃hasAgroZone.{DryZone} ⊓ ∃hasDisorder.Disorder</code></td></tr>
+    </table>
+    <p class="muted">HermiT classifies Plot_Nachchaduwa_01 into the defined classes — those types are not asserted.</p>
+  </section>
+
+  <section>
+    <p class="kicker">Axioms</p>
+    <h2>Property characteristics</h2>
+    <table>
+      <tr><th>Transitive</th><td><code>locatedIn</code> — plot → GN → DS → district → province</td></tr>
+      <tr><th>Symmetric</th><td><code>adjacentTo</code> (bund), <code>interactsWith</code> (tank-mix)</td></tr>
+      <tr><th>Asymmetric</th><td><code>precedes</code> (growth stages)</td></tr>
+      <tr><th>Functional</th><td><code>hasAgroZone</code>, <code>nicNumber</code>, <code>areaHectares</code></td></tr>
+      <tr><th>Inverse-functional</th><td><code>nicNumber</code> identifies one person</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <p class="kicker">Value partitions</p>
+    <h2>Closed sets (<code>owl:oneOf</code> + <code>AllDifferent</code>)</h2>
+    <ul>
+      <li>Agro-ecological zone: Dry, Intermediate, Wet</li>
+      <li>Season: Maha, Yala</li>
+      <li>Water: rainfed / major irrigation / minor irrigation</li>
+      <li>Growth stage: seedling → … → ripening</li>
+      <li>Severity: mild, moderate, severe</li>
+    </ul>
+    <p class="muted">Matches the OWL “closed classes / nominals” lecture.</p>
+  </section>
+
+  <section>
+    <p class="kicker">ABox</p>
+    <h2>Sri Lankan instances</h2>
+    <ul>
+      <li>Varieties Bg 300, Bg 352, Bg 360, Bg 94-1, At 362, Bw 267-3, Ld 365</li>
+      <li>Districts Anuradhapura, Polonnaruwa, Kalutara, Hambantota + GN chain</li>
+      <li>Rice blast, BLB, BPH, stem borer, paddy bug… with Sinhala labels</li>
+      <li>Farmers Sunil Perera, Kumari Fernando, Ranjith Silva</li>
+    </ul>
+  </section>
+
+  <section>
+    <p class="kicker">SPARQL · CQ2</p>
+    <h2>Symptoms → disease → treatment</h2>
+    <p><code>hasSymptom DiamondLeafLesion AND NeckRot</code></p>
+    <ul>
+      <li>Disorder: Rice blast (<em>Magnaporthe oryzae</em>)</li>
+      <li>Treatments: tricyclazole · resistant variety · avoid excess N</li>
+    </ul>
+  </section>
+
+  <section>
+    <p class="kicker">SPARQL · CQ3</p>
+    <h2>Transitive location</h2>
+    <p><code>?plot :locatedIn+ :NorthCentralProvince</code></p>
+    <ul>
+      <li>NCP-ANU-NACH-01, NACH-02 — Anuradhapura (Sunil Perera)</li>
+      <li>NCP-POL-GAL-01 — Polonnaruwa (Ranjith Silva)</li>
+    </ul>
+    <p class="muted">No plot is asserted in the province; the path walks GN → DS → district → province.</p>
+  </section>
+
+  <section>
+    <p class="kicker">Demo + submission</p>
+    <h2>What to run</h2>
+    <ul>
+      <li>Protégé: open <code>LankaPaddyAdvisor.ttl</code>, start HermiT</li>
+      <li>SPARQL tab: queries in <code>competency_queries.rq</code></li>
+      <li>Bonus UI: <code>run_demo.bat</code> → http://127.0.0.1:5050</li>
+    </ul>
+    <p class="muted">The ontology is the knowledge base. SPARQL is how the application talks to it.</p>
+  </section>
+</div>
+<p class="footer" id="pos">1 / 10 · ← →</p>
+<script>
+  const slides = [...document.querySelectorAll("section")];
+  let i = 0;
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => s.classList.toggle("on", k === i));
+    document.getElementById("pos").textContent = (i+1) + " / " + slides.length + " · ← →";
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight" || e.key === " ") show(i+1);
+    if (e.key === "ArrowLeft") show(i-1);
+  });
+  document.addEventListener("click", () => show(i+1));
+</script>
+</body>
+</html>
