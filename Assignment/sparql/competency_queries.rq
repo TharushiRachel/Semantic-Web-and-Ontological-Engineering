@@ -1,0 +1,151 @@
+# LankaPaddy Advisor — competency questions (SPARQL)
+# Prefix is bound by the demo app and by Protégé (add the prefix there).
+# Prefix:
+# PREFIX : <http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#>
+# PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+# PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+# PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# CQ1. Which rice varieties are recommended for Dry Zone Maha cultivation?
+# (definition of the defined class MahaDryZoneVariety, evaluated as a query)
+SELECT ?variety ?label ?days ?yield
+WHERE {
+  ?variety a :RiceVariety ;
+           :recommendedFor :DryZone ;
+           :suitedToSeason :Maha ;
+           rdfs:label ?label ;
+           :durationDays ?days ;
+           :yieldPotentialTPerHa ?yield .
+  FILTER (lang(?label) = "en")
+}
+ORDER BY ?label
+
+# CQ2. Symptoms diamond-leaf lesion AND neck rot — which disease is indicated, and what treats it?
+SELECT DISTINCT ?disorder ?dlabel ?treatment ?tlabel
+WHERE {
+  ?disorder :hasSymptom :DiamondLeafLesion, :NeckRot ;
+            rdfs:label ?dlabel ;
+            :treatedWith ?treatment .
+  ?treatment rdfs:label ?tlabel .
+  FILTER (lang(?dlabel) = "en" && lang(?tlabel) = "en")
+}
+
+# CQ3. Which paddy plots lie in North Central Province?  (transitive locatedIn via property path)
+SELECT ?plot ?code ?farmerName
+WHERE {
+  ?plot a :PaddyPlot ;
+        :plotCode ?code ;
+        :locatedIn+ :NorthCentralProvince .
+  OPTIONAL {
+    ?farmer :cultivates ?plot ;
+            :fullName ?farmerName .
+  }
+}
+ORDER BY ?code
+
+# CQ4. High-risk dry-zone plots (defined class HighRiskDryZonePlot) and their farmers
+SELECT ?plot ?code ?disorderLabel ?farmerName
+WHERE {
+  ?plot a :PaddyPlot ;
+        :plotCode ?code ;
+        :hasAgroZone :DryZone ;
+        :hasDisorder ?disorder .
+  ?disorder rdfs:label ?disorderLabel .
+  OPTIONAL { ?farmer :cultivates ?plot ; :fullName ?farmerName . }
+  FILTER (lang(?disorderLabel) = "en")
+}
+ORDER BY ?code
+
+# CQ5. Sinhala name and yield of Bg 352
+SELECT ?label ?sinhala ?yield ?days ?zoneLabel
+WHERE {
+  :Bg352 rdfs:label ?label ;
+         :sinhalaName ?sinhala ;
+         :yieldPotentialTPerHa ?yield ;
+         :durationDays ?days ;
+         :recommendedFor ?zone .
+  ?zone rdfs:label ?zoneLabel .
+  FILTER (lang(?label) = "en" && lang(?zoneLabel) = "en")
+}
+
+# CQ6. Adjacent plots (symmetric adjacentTo) — pest-spread neighbourhood of Nachchaduwa 01
+SELECT ?neighbour ?code ?disorderLabel
+WHERE {
+  :Plot_Nachchaduwa_01 :adjacentTo ?neighbour .
+  ?neighbour :plotCode ?code .
+  OPTIONAL {
+    ?neighbour :hasDisorder ?d .
+    ?d rdfs:label ?disorderLabel .
+    FILTER (lang(?disorderLabel) = "en")
+  }
+}
+
+# CQ7. Growth stages that precede Heading (asymmetric precedes; path for the chain)
+SELECT ?stage ?label
+WHERE {
+  ?stage :precedes+ :Heading .
+  ?stage rdfs:label ?label .
+  FILTER (lang(?label) = "en")
+}
+
+# CQ8. Rainfed varieties recommended for the Intermediate zone
+SELECT ?variety ?label ?yield
+WHERE {
+  ?variety a :RiceVariety ;
+           :recommendedFor :IntermediateZone ;
+           :suitedToWater :Rainfed ;
+           rdfs:label ?label ;
+           :yieldPotentialTPerHa ?yield .
+  FILTER (lang(?label) = "en")
+}
+ORDER BY DESC(?yield)
+
+# CQ9. Blast-affected plots (defined class BlastAffectedPlot) and current treatments
+SELECT ?plot ?code ?stageLabel ?treatmentLabel
+WHERE {
+  ?plot a :PaddyPlot ;
+        :plotCode ?code ;
+        :hasDisorder :RiceBlast ;
+        :atGrowthStage ?stage .
+  ?stage rdfs:label ?stageLabel .
+  :RiceBlast :treatedWith ?treatment .
+  ?treatment rdfs:label ?treatmentLabel .
+  FILTER (lang(?stageLabel) = "en" && lang(?treatmentLabel) = "en")
+}
+
+# CQ10. Severe pest infestations (defined class SeverePestInfestation)
+SELECT ?plot ?code ?pestLabel ?farmerName
+WHERE {
+  ?plot a :PaddyPlot ;
+        :plotCode ?code ;
+        :hasSeverity :Severe ;
+        :hasDisorder ?pest .
+  ?pest a :Pest ;
+        rdfs:label ?pestLabel .
+  OPTIONAL { ?f :cultivates ?plot ; :fullName ?farmerName . }
+  FILTER (lang(?pestLabel) = "en")
+}
+
+# CQ11. Tank-mix warnings (symmetric interactsWith)
+SELECT ?aLabel ?bLabel
+WHERE {
+  ?a :interactsWith ?b .
+  ?a rdfs:label ?aLabel .
+  ?b rdfs:label ?bLabel .
+  FILTER (lang(?aLabel) = "en" && lang(?bLabel) = "en")
+  FILTER (STR(?a) < STR(?b))
+}
+
+# CQ12. Officer Nimal Jayasuriya — which farmers and plots does he cover?
+SELECT ?farmerName ?plot ?code ?districtLabel
+WHERE {
+  :NimalJayasuriya :advises ?farmer .
+  ?farmer :fullName ?farmerName ;
+          :cultivates ?plot .
+  ?plot :plotCode ?code ;
+        :locatedIn+ ?district .
+  ?district a :District ;
+            rdfs:label ?districtLabel .
+  FILTER (lang(?districtLabel) = "en")
+}
+ORDER BY ?farmerName

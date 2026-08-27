@@ -1,0 +1,1720 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HambantotaDistrict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District"/>
+    <rdfs:label xml:lang="en">Hambantota</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SouthernProvince"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RanjithSilva">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <fullName>Ranjith Silva</fullName>
+    <nicNumber>196634567V</nicNumber>
+    <cultivates rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Wirawila_01"/>
+    <cultivates rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Galamuna_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b89">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RedYellowLatosol"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b90"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b131">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HoranaNorthGN"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b132"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DiamondLeafLesion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Diamond-shaped leaf lesion</rdfs:label>
+    <sinhalaName>දියමන්ති හැඩයේ කොළ තුවාල</sinhalaName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone"/>
+    <rdfs:label xml:lang="en">Intermediate zone</rdfs:label>
+    <rdfs:label xml:lang="si">අතරමැදි කලාපය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SheathBlight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disease"/>
+    <rdfs:label xml:lang="en">Sheath blight</rdfs:label>
+    <scientificName>Rhizoctonia solani</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterSoakedLesion"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HexaconazoleSpray"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WiderSpacingPractice"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b14">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b15"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SeverePestInfestation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Severe pest infestation</rdfs:label>
+    <rdfs:comment xml:lang="en">DEFINED class. PaddyPlot ⊓ ∃hasSeverity.{Severe} ⊓ ∃hasDisorder.Pest.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b58"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownSpot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disease"/>
+    <rdfs:label xml:lang="en">Brown spot</rdfs:label>
+    <scientificName>Bipolaris oryzae</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownCircularSpot"/>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowingLeaf"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#MancozebSpray"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PotassiumSupplement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b102">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Seedling"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b103"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#plotCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Farmer</rdfs:label>
+    <rdfs:label xml:lang="si">ගොවියා</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. A person who cultivates paddy in Sri Lanka.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#releaseYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b51">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b49"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceLeafFolder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest"/>
+    <rdfs:label xml:lang="en">Rice leaf folder</rdfs:label>
+    <scientificName>Cnaphalocrocis medinalis</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RolledLeaf"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Chlorantraniliprole"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LightTrapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">LankaPaddy Advisor</rdfs:label>
+    <rdfs:comment xml:lang="en">Application ontology for a Sri Lankan paddy (rice) advisory system: variety recommendation by agro-ecological zone and season, symptom-based diagnosis of pests/diseases, and treatment advice.</rdfs:comment>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b94">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Alluvial"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Horana_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <plotCode>WP-KAL-HOR-01</plotCode>
+    <areaHectares rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.30</areaHectares>
+    <sowingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-20</sowingDate>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HoranaNorthGN"/>
+    <hasAgroZone rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <grownInSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <hasSoil rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Alluvial"/>
+    <hasWaterRegime rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <atGrowthStage rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering"/>
+    <growsVariety rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg352"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WiderSpacingPractice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Wider plant spacing</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:label xml:lang="en">Tillering</rdfs:label>
+    <precedes rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PanicleInitiation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PheromoneMassTrapping">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Pheromone mass trapping</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NeckRot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Neck rot</rdfs:label>
+    <sinhalaName>බෙල්ල කුණුවීම</sinhalaName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#precedes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:label xml:lang="en">precedes</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:comment xml:lang="en">Asymmetric: Seedling precedes Tillering, never the reverse.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WesternProvince">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Province"/>
+    <rdfs:label xml:lang="en">Western Province</rdfs:label>
+    <rdfs:label xml:lang="si">බස්නාහිර පළාත</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PanicleInitiation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:label xml:lang="en">Panicle initiation</rdfs:label>
+    <precedes rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Heading"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b56">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b53"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b57"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg352">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">Bg 352</rdfs:label>
+    <sinhalaName>බීජී 352</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6.5</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1992</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMinor"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownSpot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#cultivates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">cultivates</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg94_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">Bg 94-1</rdfs:label>
+    <sinhalaName>බීජී 94-1</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.5</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1975</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowStemBorer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b93">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RedYellowLatosol"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b94"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b100">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ripening"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b70">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b71"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NitrogenDeficiency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NutrientDeficiency"/>
+    <rdfs:label xml:lang="en">Nitrogen deficiency</rdfs:label>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowingLeaf"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#UreaTopDressing"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b104">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PanicleInitiation"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b105"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NutrientDeficiency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+    <rdfs:label xml:lang="en">Nutrient deficiency</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b88">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LowHumicGley"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b89"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#treatedWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">treated with</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Treatment</rdfs:label>
+    <rdfs:label xml:lang="si">ප්‍රතිකාරය</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. An intervention that manages a disorder.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b137">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NimalJayasuriya"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b138"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RolledLeaf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Rolled leaf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b46">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b43"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b47"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ld365">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">Ld 365</rdfs:label>
+    <sinhalaName>එල්ඩී 365</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.4</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2010</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceLeafFolder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CultivationSeason"/>
+    <rdfs:label xml:lang="en">Maha</rdfs:label>
+    <rdfs:label xml:lang="si">මහ කන්නය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasAgroZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">has agro-ecological zone</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone"/>
+    <rdfs:comment xml:lang="en">Functional: a plot belongs to exactly one agro-ecological zone.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment"/>
+    <rdfs:label xml:lang="en">Chemical treatment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#FertilizerTreatment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment"/>
+    <rdfs:label xml:lang="en">Fertilizer treatment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b32">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DSDivision"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b33"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b62">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b59"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b63"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b71">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b72"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#TricyclazoleSpray">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Tricyclazole foliar spray</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.6</doseKgPerHa>
+    <interactsWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BuprofezinSpray"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LowHumicGley">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SoilType"/>
+    <rdfs:label xml:lang="en">Low humic gley</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SouthernProvince">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Province"/>
+    <rdfs:label xml:lang="en">Southern Province</rdfs:label>
+    <rdfs:label xml:lang="si">දකුණු පළාත</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg360">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">Bg 360</rdfs:label>
+    <sinhalaName>බීජී 360</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6.0</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2006</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BacterialLeafBlight"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b44">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#suitedToSeason"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b57">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b54"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthCentralProvince">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Province"/>
+    <rdfs:label xml:lang="en">North Central Province</rdfs:label>
+    <rdfs:label xml:lang="si">උතුරු මැද පළාත</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Chlorantraniliprole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Chlorantraniliprole</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.15</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment"/>
+    <rdfs:label xml:lang="en">Cultural practice</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#observedSymptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">observed symptom</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceBlast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disease"/>
+    <rdfs:label xml:lang="en">Rice blast</rdfs:label>
+    <rdfs:label xml:lang="si">පිපීම</rdfs:label>
+    <scientificName>Magnaporthe oryzae</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DiamondLeafLesion"/>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NeckRot"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#TricyclazoleSpray"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ResistantVarietyPractice"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AvoidExcessNitrogen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowingLeaf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Yellowing leaf</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b127">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HoranaDS"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b128"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b139">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_02"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b140"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SunilPerera">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <fullName>Sunil Perera</fullName>
+    <nicNumber>197512345V</nicNumber>
+    <phone>0771234567</phone>
+    <cultivates rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_01"/>
+    <cultivates rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <plotCode>NCP-ANU-NACH-01</plotCode>
+    <areaHectares rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.80</areaHectares>
+    <sowingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-11-12</sowingDate>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NachchaduwaGN"/>
+    <hasAgroZone rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <grownInSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <hasSoil rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LowHumicGley"/>
+    <hasWaterRegime rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <atGrowthStage rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Heading"/>
+    <growsVariety rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg300"/>
+    <hasDisorder rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceBlast"/>
+    <hasSeverity rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Moderate"/>
+    <observedSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DiamondLeafLesion"/>
+    <observedSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NeckRot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#scientificName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#nicNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:label xml:lang="en">NIC number</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Functional and inverse-functional: a person has at most one NIC, and a NIC identifies at most one person.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <plotCode>NCP-ANU-NACH-02</plotCode>
+    <areaHectares rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.45</areaHectares>
+    <sowingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-11-10</sowingDate>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NachchaduwaGN"/>
+    <hasAgroZone rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <grownInSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <hasSoil rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LowHumicGley"/>
+    <hasWaterRegime rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <atGrowthStage rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering"/>
+    <growsVariety rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg94_1"/>
+    <hasDisorder rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownPlanthopper"/>
+    <hasSeverity rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severe"/>
+    <observedSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Hopperburn"/>
+    <adjacentTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b153">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SheathBlight"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b154"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b106">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ripening"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime"/>
+    <rdfs:label xml:lang="en">Rainfed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b77">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b78"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b10">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b11"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b74">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b75"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b16">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CultivationSeason"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b17"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasSeverity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Wirawila_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <plotCode>SP-HAM-WIR-01</plotCode>
+    <areaHectares rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.20</areaHectares>
+    <sowingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-11-01</sowingDate>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WirawilaGN"/>
+    <hasAgroZone rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <grownInSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <hasSoil rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RedYellowLatosol"/>
+    <hasWaterRegime rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMinor"/>
+    <atGrowthStage rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ripening"/>
+    <growsVariety rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#At362"/>
+    <hasDisorder rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowStemBorer"/>
+    <hasSeverity rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Mild"/>
+    <observedSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WhiteEarHead"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KalutaraDistrict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District"/>
+    <rdfs:label xml:lang="en">Kalutara</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WesternProvince"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#partOfPlant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">part of plant</rdfs:label>
+    <rdfs:comment xml:lang="en">Transitive plant anatomy (leaf part of canopy part of plant).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b96">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Seedling"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b97"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b53">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasAgroZone"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Symptom</rdfs:label>
+    <rdfs:label xml:lang="si">රෝග ලක්ෂණය</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. An observable field symptom.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#adjacentTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:label xml:lang="en">adjacent to</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:comment xml:lang="en">Symmetric: if plot A shares a bund with B, then B shares it with A. Used to reason about pest spread.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Water regime</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b79"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#suitedToSeason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">suited to season</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CultivationSeason"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ShortDurationVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:subClassOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b64"/>
+    <rdfs:comment xml:lang="en">Primitive subclass of RiceVariety (necessary condition only: has a recorded duration).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#contains">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#locatedIn"/>
+    <rdfs:label xml:lang="en">contains</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#indicates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasSymptom"/>
+    <rdfs:label xml:lang="en">indicates</rdfs:label>
+    <rdfs:comment xml:lang="en">A field symptom indicates one or more disorders.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CopperBactericide">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Copper bactericide</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Mild">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severity"/>
+    <rdfs:label xml:lang="en">Mild</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion"/>
+    <rdfs:label xml:lang="en">District</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Seedling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:label xml:lang="en">Seedling</rdfs:label>
+    <precedes rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BuprofezinSpray">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Buprofezin spray</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasDisorder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has disorder</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b23">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b24"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasWaterRegime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HoranaDS">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DSDivision"/>
+    <rdfs:label xml:lang="en">Horana DS</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KalutaraDistrict"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b105">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Heading"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b106"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b19">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WirawilaGN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GNDivision"/>
+    <rdfs:label xml:lang="en">Wirawila GN</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#TissamaharamaDS"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#At362">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">At 362</rdfs:label>
+    <sinhalaName>ඒටී 362</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6.2</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2003</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMinor"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownPlanthopper"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowStemBorer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest"/>
+    <rdfs:label xml:lang="en">Yellow stem borer</rdfs:label>
+    <scientificName>Scirpophaga incertulas</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WhiteEarHead"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CartapHydrochloride"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PheromoneMassTrapping"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Moderate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severity"/>
+    <rdfs:label xml:lang="en">Moderate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#phone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b27">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b28"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#resistantTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">resistant to</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b103">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b104"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b38">
+    <owl:intersectionOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b40"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BacterialLeafBlight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disease"/>
+    <rdfs:label xml:lang="en">Bacterial leaf blight</rdfs:label>
+    <scientificName>Xanthomonas oryzae pv. oryzae</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterSoakedLesion"/>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowingLeaf"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CopperBactericide"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CleanSeedPractice"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b6">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgriculturalOfficer"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b45">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b46"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthWesternProvince">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Province"/>
+    <rdfs:label xml:lang="en">North Western Province</rdfs:label>
+    <rdfs:label xml:lang="si">වයඹ පළාත</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RedYellowLatosol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SoilType"/>
+    <rdfs:label xml:lang="en">Red-yellow latosol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Galamuna_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <plotCode>NCP-POL-GAL-01</plotCode>
+    <areaHectares rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.60</areaHectares>
+    <sowingDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-11-08</sowingDate>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GalamunaGN"/>
+    <hasAgroZone rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <grownInSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <hasSoil rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Alluvial"/>
+    <hasWaterRegime rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <atGrowthStage rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering"/>
+    <growsVariety rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg352"/>
+    <hasDisorder rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NitrogenDeficiency"/>
+    <hasSeverity rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Moderate"/>
+    <observedSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowingLeaf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#grownInSeason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">grown in season</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CultivationSeason"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b20">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severity"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZoneVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Dry-zone variety</rdfs:label>
+    <rdfs:comment xml:lang="en">DEFINED class. Equivalent to RiceVariety ⊓ ∃recommendedFor.{DryZone}.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b38"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#fullName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#cultivatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#cultivates"/>
+    <rdfs:label xml:lang="en">cultivated by</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b48">
+    <owl:intersectionOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b50"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b26">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b27"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b141">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Wirawila_01"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b142"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#recommendedFor"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b1"/>
+    <rdfs:comment xml:lang="en">Covering axiom: a person in this application is a farmer or an officer.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#MancozebSpray">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Mancozeb foliar spray</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</doseKgPerHa>
+    <interactsWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CopperBactericide"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b30">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Province"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b31"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b135">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KumariFernando"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b136"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Rice variety</rdfs:label>
+    <rdfs:label xml:lang="si">වී වර්ගය</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. A named rice cultivar released by RRDI / DOA.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#suitedToWater">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">suited to water regime</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bw267_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">Bw 267-3</rdfs:label>
+    <sinhalaName>බීඩබ්ලිව් 267-3</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">105</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.8</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1994</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SheathBlight"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b22"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg300">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:label xml:lang="en">Bg 300</rdfs:label>
+    <sinhalaName>බීජී 300</sinhalaName>
+    <durationDays rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</durationDays>
+    <yieldPotentialTPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.0</yieldPotentialTPerHa>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2000</releaseYear>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <recommendedFor rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Maha"/>
+    <suitedToSeason rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <suitedToWater rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <resistantTo rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceBlast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b69">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b70"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b76">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b77"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KumariFernando">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <fullName>Kumari Fernando</fullName>
+    <nicNumber>198823456V</nicNumber>
+    <phone>0719876543</phone>
+    <cultivates rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Horana_01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NimalJayasuriya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgriculturalOfficer"/>
+    <fullName>Nimal Jayasuriya</fullName>
+    <nicNumber>197001234V</nicNumber>
+    <advises rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SunilPerera"/>
+    <advises rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RanjithSilva"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b115">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b116"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownPlanthopper">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest"/>
+    <rdfs:label xml:lang="en">Brown planthopper</rdfs:label>
+    <rdfs:label xml:lang="si">මහු කුරුමිණියා</rdfs:label>
+    <scientificName>Nilaparvata lugens</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Hopperburn"/>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowingLeaf"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BuprofezinSpray"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AlternateWetDry"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AvoidExcessNitrogen"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b87">
+    <owl:oneOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b88"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b11">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KurunegalaDistrict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District"/>
+    <rdfs:label xml:lang="en">Kurunegala</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthWesternProvince"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BlastAffectedPlot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Blast-affected plot</rdfs:label>
+    <rdfs:comment xml:lang="en">DEFINED class. PaddyPlot ⊓ ∃hasDisorder.{RiceBlast}.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b48"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+    <rdfs:label xml:lang="en">Disease</rdfs:label>
+    <rdfs:label xml:lang="si">රෝගය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#sinhalaName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b132">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WirawilaGN"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterSoakedLesion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Water-soaked leaf lesion</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#MedirigiriyaDS">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DSDivision"/>
+    <rdfs:label xml:lang="en">Medirigiriya DS</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PolonnaruwaDistrict"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Severity</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b107"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b117">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthWesternProvince"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b118"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b47">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b44"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Agro-ecological zone</rdfs:label>
+    <rdfs:comment xml:lang="en">Value partition: Dry / Intermediate / Wet zone of Sri Lanka.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b65"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severity"/>
+    <rdfs:label xml:lang="en">Severe</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NuwaragamPalathaEastDS">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DSDivision"/>
+    <rdfs:label xml:lang="en">Nuwaragam Palatha East DS</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AnuradhapuraDistrict"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#areaHectares">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Alluvial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SoilType"/>
+    <rdfs:label xml:lang="en">Alluvial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b26"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b98">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PanicleInitiation"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b99"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HighRiskDryZonePlot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">High-risk dry-zone plot</rdfs:label>
+    <rdfs:comment xml:lang="en">DEFINED class. PaddyPlot ⊓ ∃hasAgroZone.{DryZone} ⊓ ∃hasDisorder.Disorder.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b52"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ripening">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:label xml:lang="en">Ripening</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Province">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion"/>
+    <rdfs:label xml:lang="en">Province</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b86">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMinor"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HexaconazoleSpray">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Hexaconazole spray</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.8</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b42">
+    <owl:intersectionOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b45"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HoranaNorthGN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GNDivision"/>
+    <rdfs:label xml:lang="en">Horana North GN</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HoranaDS"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b111">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b112"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b37">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasDisorder"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CartapHydrochloride">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Cartap hydrochloride</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b113">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Moderate"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b114"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b28">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#FertilizerTreatment"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PotassiumSupplement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#FertilizerTreatment"/>
+    <rdfs:label xml:lang="en">Muriate of potash supplement</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30.0</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b36">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#advises"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b37"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Paddy plot</rdfs:label>
+    <rdfs:label xml:lang="si">කුඹුර</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. A cultivated paddy field (plot).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b66">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b67"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b116">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthCentralProvince"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b117"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b72">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b144">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg352"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b145"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Disorder</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. A pest, disease or nutrient deficiency that harms paddy.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Hopperburn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Hopperburn</rdfs:label>
+    <sinhalaName>කොළ දැවී යාම</sinhalaName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyBug">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest"/>
+    <rdfs:label xml:lang="en">Paddy bug</rdfs:label>
+    <rdfs:label xml:lang="si">හීන් වන්නා</rdfs:label>
+    <scientificName>Leptocorisa oratorius</scientificName>
+    <hasSymptom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WhiteEarHead"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NeemSeedExtract"/>
+    <treatedWith rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SynchronousPlanting"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b110">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severe"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b158">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NitrogenDeficiency"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+    <rdfs:label xml:lang="en">Pest</rdfs:label>
+    <rdfs:label xml:lang="si">පළිබෝධය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DSDivision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion"/>
+    <rdfs:label xml:lang="en">Divisional Secretariat</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b50">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b51"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NachchaduwaGN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GNDivision"/>
+    <rdfs:label xml:lang="en">Nachchaduwa GN</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NuwaragamPalathaEastDS"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b142">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Galamuna_01"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b143"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CleanSeedPractice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Use certified clean seed</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PolonnaruwaDistrict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District"/>
+    <rdfs:label xml:lang="en">Polonnaruwa</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthCentralProvince"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b154">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownPlanthopper"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b155"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LightTrapping">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Light trapping</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b114">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severe"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b125">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NuwaragamPalathaEastDS"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b126"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b140">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Horana_01"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b141"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b145">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg360"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b146"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b97">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Tillering"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b98"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AvoidExcessNitrogen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Avoid excess nitrogen at tillering</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b121">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PolonnaruwaDistrict"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b122"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#UreaTopDressing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#FertilizerTreatment"/>
+    <rdfs:label xml:lang="en">Urea top dressing</rdfs:label>
+    <doseKgPerHa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50.0</doseKgPerHa>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b17">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b18"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b67">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IntermediateZone"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b68"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b91">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b92"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#recommendedFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">recommended for zone</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone"/>
+    <rdfs:comment xml:lang="en">Not functional: one variety may be recommended for several zones.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#treats">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#treatedWith"/>
+    <rdfs:label xml:lang="en">treats</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b55">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b56"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GalamunaGN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GNDivision"/>
+    <rdfs:label xml:lang="en">Galamuna GN</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#MedirigiriyaDS"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasSymptom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has symptom</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GNDivision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion"/>
+    <rdfs:label xml:lang="en">Grama Niladhari division</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b83">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b84"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b136">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RanjithSilva"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b137"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#doseKgPerHa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone"/>
+    <rdfs:label xml:lang="en">Wet zone</rdfs:label>
+    <rdfs:label xml:lang="si">තෙත් කලාපය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b149">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ld365"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b150"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CultivationSeason">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Cultivation season</rdfs:label>
+    <rdfs:comment xml:lang="en">Value partition: Maha and Yala.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b73"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b157">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyBug"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b158"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b152">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownSpot"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b153"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Administrative region</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. Node in the Sri Lankan GN → DS → District → Province hierarchy.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#tamilName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMinor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime"/>
+    <rdfs:label xml:lang="en">Minor irrigation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b109">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Moderate"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b110"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b64">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#durationDays"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b156">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceLeafFolder"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b157"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasSeverity"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Severe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b78">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#yieldPotentialTPerHa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b40">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b41"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b147">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#At362"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b148"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#doaAdvisoryUrl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b43">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#recommendedFor"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b128">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#TissamaharamaDS"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b129"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Heading">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+    <rdfs:label xml:lang="en">Heading</rdfs:label>
+    <precedes rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Ripening"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b68">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WetZone"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b54">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasDisorder"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b85">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b86"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b30"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b101">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b102"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CultivationSeason"/>
+    <rdfs:label xml:lang="en">Yala</rdfs:label>
+    <rdfs:label xml:lang="si">යල කන්නය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b95">
+    <owl:oneOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b96"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b41">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b39"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#MahaDryZoneVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Maha dry-zone variety</rdfs:label>
+    <rdfs:comment xml:lang="en">DEFINED class. RiceVariety ⊓ ∃recommendedFor.{DryZone} ⊓ ∃suitedToSeason.{Maha}.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b42"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b112">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Mild"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b113"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#sowingDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SynchronousPlanting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Synchronous planting in the GN division</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b63">
+    <rdf:first rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b60"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b90">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Alluvial"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#TissamaharamaDS">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DSDivision"/>
+    <rdfs:label xml:lang="en">Tissamaharama DS</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HambantotaDistrict"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Growth stage</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b95"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#affects">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasDisorder"/>
+    <rdfs:label xml:lang="en">affects</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b151">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BacterialLeafBlight"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b152"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NeemSeedExtract">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:label xml:lang="en">Neem seed kernel extract</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b13">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Treatment"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b14"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b118">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WesternProvince"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b119"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b133">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b134"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SoilType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Soil type</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b87"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b33">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GNDivision"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#interactsWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:label xml:lang="en">interacts with</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ChemicalTreatment"/>
+    <rdfs:comment xml:lang="en">Symmetric: if pesticide A should not be tank-mixed with B, the warning holds both ways.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b138">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Plot_Nachchaduwa_01"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b139"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#locatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">located in</rdfs:label>
+    <rdfs:comment xml:lang="en">Transitive administrative containment. Plot in GN, GN in DS, DS in District, District in Province ⇒ plot in Province.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AdministrativeRegion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WaterRegime"/>
+    <rdfs:label xml:lang="en">Major irrigation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#DryZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone"/>
+    <rdfs:label xml:lang="en">Dry zone</rdfs:label>
+    <rdfs:label xml:lang="si">වියළි කලාපය</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b150">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceBlast"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b151"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b18">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SoilType"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b19"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b148">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bw267_3"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b149"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b81">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMajor"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b82"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b143">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg300"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b144"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#atGrowthStage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GrowthStage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasSoil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SoilType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#durationDays">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b49">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasDisorder"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceBlast"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b61">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b62"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b122">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KurunegalaDistrict"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b123"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b82">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#IrrigatedMinor"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AnuradhapuraDistrict">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District"/>
+    <rdfs:label xml:lang="en">Anuradhapura</rdfs:label>
+    <locatedIn rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NorthCentralProvince"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b84">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b85"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgriculturalOfficer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Agricultural officer</rdfs:label>
+    <rdfs:comment xml:lang="en">Primitive class. DOA / provincial extension officer.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b130">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#GalamunaGN"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b131"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b119">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SouthernProvince"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b120"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+    <owl:members rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b35"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#advises">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">advises</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgriculturalOfficer"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#growsVariety">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#PaddyPlot"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#RiceVariety"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b155">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#YellowStemBorer"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b156"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b120">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AnuradhapuraDistrict"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b121"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b92">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#LowHumicGley"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b93"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b75">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Yala"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b15">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgroEcologicalZone"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AgriculturalOfficer"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b73">
+    <owl:oneOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b74"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#AlternateWetDry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Alternate wetting and drying</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b1">
+    <owl:unionOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#ResistantVarietyPractice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#CulturalPractice"/>
+    <rdfs:label xml:lang="en">Plant a resistant variety</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b79">
+    <owl:oneOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b80"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b22">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disease"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b23"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b134">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#SunilPerera"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b135"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b129">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NachchaduwaGN"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b130"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b107">
+    <owl:oneOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b108"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#hasDisorder"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Pest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#WhiteEarHead">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">White ear head</rdfs:label>
+    <sinhalaName>සුදු කරල්</sinhalaName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#BrownCircularSpot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Symptom"/>
+    <rdfs:label xml:lang="en">Brown circular leaf spot</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b24">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#NutrientDeficiency"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b146">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Bg94_1"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b147"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b12">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Disorder"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b13"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b99">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Heading"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b100"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b126">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#MedirigiriyaDS"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b127"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b123">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#KalutaraDistrict"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b124"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b65">
+    <owl:oneOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b66"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b80">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Rainfed"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b81"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b124">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#HambantotaDistrict"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b125"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Farmer"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b31">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#District"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b32"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b52">
+    <owl:intersectionOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b55"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b58">
+    <owl:intersectionOf rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b61"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b35">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#cultivates"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b36"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b108">
+    <rdf:first rdf:resource="http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#Mild"/>
+    <rdf:rest rdf:nodeID="n15298d1d3cab4a4cb6f82bb2ac8ff6b2b109"/>
+  </rdf:Description>
+</rdf:RDF>

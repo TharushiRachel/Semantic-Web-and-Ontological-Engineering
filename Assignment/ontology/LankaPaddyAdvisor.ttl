@@ -1,0 +1,839 @@
+@prefix :      <http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+#  LankaPaddy Advisor — application ontology
+#  IT 5402 / IT 5422 Semantic Web and Ontological Engineering
+#  Student: Tharushi Rachel
+#
+#  Purpose: back-end knowledge base for a Sri Lankan paddy-farming
+#  advisory application. A farmer (or AI front end) describes a plot
+#  and symptoms; the ontology recommends varieties, diagnoses
+#  disorders and suggests treatments — with explanations.
+#################################################################
+
+<http://www.semanticweb.org/tharushirachel/ontologies/2026/LankaPaddyAdvisor>
+    a owl:Ontology ;
+    rdfs:label "LankaPaddy Advisor"@en ;
+    rdfs:comment "Application ontology for a Sri Lankan paddy (rice) advisory system: variety recommendation by agro-ecological zone and season, symptom-based diagnosis of pests/diseases, and treatment advice."@en ;
+    owl:versionInfo "1.0.0" .
+
+#################################################################
+#  1. Upper taxonomy  (primitive classes unless marked defined)
+#################################################################
+
+:Farmer a owl:Class ;
+    rdfs:label "Farmer"@en, "ගොවියා"@si ;
+    rdfs:comment "Primitive class. A person who cultivates paddy in Sri Lanka."@en .
+
+:AgriculturalOfficer a owl:Class ;
+    rdfs:label "Agricultural officer"@en ;
+    rdfs:comment "Primitive class. DOA / provincial extension officer."@en .
+
+:Person a owl:Class ;
+    owl:equivalentClass [ owl:unionOf ( :Farmer :AgriculturalOfficer ) ] ;
+    rdfs:comment "Covering axiom: a person in this application is a farmer or an officer."@en .
+
+:PaddyPlot a owl:Class ;
+    rdfs:label "Paddy plot"@en, "කුඹුර"@si ;
+    rdfs:comment "Primitive class. A cultivated paddy field (plot)."@en .
+
+:AdministrativeRegion a owl:Class ;
+    rdfs:label "Administrative region"@en ;
+    rdfs:comment "Primitive class. Node in the Sri Lankan GN → DS → District → Province hierarchy."@en .
+
+:Province     a owl:Class ; rdfs:subClassOf :AdministrativeRegion ; rdfs:label "Province"@en .
+:District     a owl:Class ; rdfs:subClassOf :AdministrativeRegion ; rdfs:label "District"@en .
+:DSDivision   a owl:Class ; rdfs:subClassOf :AdministrativeRegion ; rdfs:label "Divisional Secretariat"@en .
+:GNDivision   a owl:Class ; rdfs:subClassOf :AdministrativeRegion ; rdfs:label "Grama Niladhari division"@en .
+
+:RiceVariety a owl:Class ;
+    rdfs:label "Rice variety"@en, "වී වර්ගය"@si ;
+    rdfs:comment "Primitive class. A named rice cultivar released by RRDI / DOA."@en .
+
+:Symptom a owl:Class ;
+    rdfs:label "Symptom"@en, "රෝග ලක්ෂණය"@si ;
+    rdfs:comment "Primitive class. An observable field symptom."@en .
+
+:Disorder a owl:Class ;
+    rdfs:label "Disorder"@en ;
+    rdfs:comment "Primitive class. A pest, disease or nutrient deficiency that harms paddy."@en .
+
+:Disease a owl:Class ;
+    rdfs:subClassOf :Disorder ;
+    rdfs:label "Disease"@en, "රෝගය"@si .
+
+:Pest a owl:Class ;
+    rdfs:subClassOf :Disorder ;
+    rdfs:label "Pest"@en, "පළිබෝධය"@si .
+
+:NutrientDeficiency a owl:Class ;
+    rdfs:subClassOf :Disorder ;
+    rdfs:label "Nutrient deficiency"@en .
+
+:Treatment a owl:Class ;
+    rdfs:label "Treatment"@en, "ප්‍රතිකාරය"@si ;
+    rdfs:comment "Primitive class. An intervention that manages a disorder."@en .
+
+:ChemicalTreatment  a owl:Class ; rdfs:subClassOf :Treatment ; rdfs:label "Chemical treatment"@en .
+:CulturalPractice   a owl:Class ; rdfs:subClassOf :Treatment ; rdfs:label "Cultural practice"@en .
+:FertilizerTreatment a owl:Class ; rdfs:subClassOf :Treatment ; rdfs:label "Fertilizer treatment"@en .
+
+# --- value-partition classes (closed with owl:oneOf below) ---
+:AgroEcologicalZone a owl:Class ;
+    rdfs:label "Agro-ecological zone"@en ;
+    rdfs:comment "Value partition: Dry / Intermediate / Wet zone of Sri Lanka."@en .
+
+:CultivationSeason a owl:Class ;
+    rdfs:label "Cultivation season"@en ;
+    rdfs:comment "Value partition: Maha and Yala."@en .
+
+:WaterRegime a owl:Class ;
+    rdfs:label "Water regime"@en .
+
+:SoilType a owl:Class ;
+    rdfs:label "Soil type"@en .
+
+:GrowthStage a owl:Class ;
+    rdfs:label "Growth stage"@en .
+
+:Severity a owl:Class ;
+    rdfs:label "Severity"@en .
+
+#################################################################
+#  2. Disjointness  (required because OWL has no unique-name assumption)
+#################################################################
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( :Farmer :AgriculturalOfficer ) .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( :Farmer :PaddyPlot :RiceVariety :Symptom :Disorder :Treatment
+                 :AdministrativeRegion :AgroEcologicalZone :CultivationSeason
+                 :WaterRegime :SoilType :GrowthStage :Severity ) .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( :Disease :Pest :NutrientDeficiency ) .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( :ChemicalTreatment :CulturalPractice :FertilizerTreatment ) .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( :Province :District :DSDivision :GNDivision ) .
+
+#################################################################
+#  3. Object properties
+#################################################################
+
+:locatedIn a owl:ObjectProperty, owl:TransitiveProperty ;
+    rdfs:label "located in"@en ;
+    rdfs:comment "Transitive administrative containment. Plot in GN, GN in DS, DS in District, District in Province ⇒ plot in Province."@en ;
+    rdfs:range :AdministrativeRegion .
+
+:contains a owl:ObjectProperty ;
+    owl:inverseOf :locatedIn ;
+    rdfs:label "contains"@en .
+
+:hasAgroZone a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "has agro-ecological zone"@en ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :AgroEcologicalZone ;
+    rdfs:comment "Functional: a plot belongs to exactly one agro-ecological zone."@en .
+
+:cultivates a owl:ObjectProperty ;
+    rdfs:label "cultivates"@en ;
+    rdfs:domain :Farmer ;
+    rdfs:range  :PaddyPlot .
+
+:cultivatedBy a owl:ObjectProperty ;
+    owl:inverseOf :cultivates ;
+    rdfs:label "cultivated by"@en .
+
+:advises a owl:ObjectProperty ;
+    rdfs:label "advises"@en ;
+    rdfs:domain :AgriculturalOfficer ;
+    rdfs:range  :Farmer .
+
+:adjacentTo a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:label "adjacent to"@en ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :PaddyPlot ;
+    rdfs:comment "Symmetric: if plot A shares a bund with B, then B shares it with A. Used to reason about pest spread."@en .
+
+:recommendedFor a owl:ObjectProperty ;
+    rdfs:label "recommended for zone"@en ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  :AgroEcologicalZone ;
+    rdfs:comment "Not functional: one variety may be recommended for several zones."@en .
+
+:suitedToSeason a owl:ObjectProperty ;
+    rdfs:label "suited to season"@en ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  :CultivationSeason .
+
+:suitedToWater a owl:ObjectProperty ;
+    rdfs:label "suited to water regime"@en ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  :WaterRegime .
+
+:grownInSeason a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:label "grown in season"@en ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :CultivationSeason .
+
+:hasSoil a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :SoilType .
+
+:hasWaterRegime a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :WaterRegime .
+
+:atGrowthStage a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :GrowthStage .
+
+:precedes a owl:ObjectProperty, owl:AsymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:label "precedes"@en ;
+    rdfs:domain :GrowthStage ;
+    rdfs:range  :GrowthStage ;
+    rdfs:comment "Asymmetric: Seedling precedes Tillering, never the reverse."@en .
+
+:hasDisorder a owl:ObjectProperty ;
+    rdfs:label "has disorder"@en ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :Disorder .
+
+:affects a owl:ObjectProperty ;
+    owl:inverseOf :hasDisorder ;
+    rdfs:label "affects"@en .
+
+:hasSeverity a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :Severity .
+
+:hasSymptom a owl:ObjectProperty ;
+    rdfs:label "has symptom"@en ;
+    rdfs:domain :Disorder ;
+    rdfs:range  :Symptom .
+
+:indicates a owl:ObjectProperty ;
+    owl:inverseOf :hasSymptom ;
+    rdfs:label "indicates"@en ;
+    rdfs:comment "A field symptom indicates one or more disorders."@en .
+
+:observedSymptom a owl:ObjectProperty ;
+    rdfs:label "observed symptom"@en ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :Symptom .
+
+:treatedWith a owl:ObjectProperty ;
+    rdfs:label "treated with"@en ;
+    rdfs:domain :Disorder ;
+    rdfs:range  :Treatment .
+
+:treats a owl:ObjectProperty ;
+    owl:inverseOf :treatedWith ;
+    rdfs:label "treats"@en .
+
+:resistantTo a owl:ObjectProperty ;
+    rdfs:label "resistant to"@en ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  :Disorder .
+
+:interactsWith a owl:ObjectProperty, owl:SymmetricProperty ;
+    rdfs:label "interacts with"@en ;
+    rdfs:domain :ChemicalTreatment ;
+    rdfs:range  :ChemicalTreatment ;
+    rdfs:comment "Symmetric: if pesticide A should not be tank-mixed with B, the warning holds both ways."@en .
+
+:growsVariety a owl:ObjectProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  :RiceVariety .
+
+:partOfPlant a owl:ObjectProperty, owl:TransitiveProperty ;
+    rdfs:label "part of plant"@en ;
+    rdfs:comment "Transitive plant anatomy (leaf part of canopy part of plant)."@en .
+
+[] a owl:AllDisjointProperties ;
+   owl:members ( :cultivates :advises :hasDisorder ) .
+
+#################################################################
+#  4. Datatype properties
+#################################################################
+
+:nicNumber a owl:DatatypeProperty, owl:FunctionalProperty, owl:InverseFunctionalProperty ;
+    rdfs:label "NIC number"@en ;
+    rdfs:domain :Person ;
+    rdfs:range  xsd:string ;
+    rdfs:comment "Functional and inverse-functional: a person has at most one NIC, and a NIC identifies at most one person."@en .
+
+:fullName a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :Person ;
+    rdfs:range  xsd:string .
+
+:phone a owl:DatatypeProperty ;
+    rdfs:domain :Person ;
+    rdfs:range  xsd:string .
+
+:plotCode a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  xsd:string .
+
+:areaHectares a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  xsd:decimal .
+
+:sowingDate a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :PaddyPlot ;
+    rdfs:range  xsd:date .
+
+:sinhalaName a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+
+:tamilName a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+
+:scientificName a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+
+:yieldPotentialTPerHa a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  xsd:decimal .
+
+:durationDays a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  xsd:integer .
+
+:releaseYear a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain :RiceVariety ;
+    rdfs:range  xsd:gYear .
+
+:doseKgPerHa a owl:DatatypeProperty ;
+    rdfs:domain :Treatment ;
+    rdfs:range  xsd:decimal .
+
+:doaAdvisoryUrl a owl:DatatypeProperty ;
+    rdfs:range xsd:anyURI .
+
+#################################################################
+#  5. Defined classes  (necessary AND sufficient conditions)
+#################################################################
+
+# Dry-zone variety = rice variety recommended for the Dry Zone
+:DryZoneVariety a owl:Class ;
+    rdfs:label "Dry-zone variety"@en ;
+    rdfs:comment "DEFINED class. Equivalent to RiceVariety ⊓ ∃recommendedFor.{DryZone}."@en ;
+    owl:equivalentClass [
+        owl:intersectionOf (
+            :RiceVariety
+            [ a owl:Restriction ;
+              owl:onProperty :recommendedFor ;
+              owl:hasValue :DryZone ]
+        )
+    ] .
+
+# Maha × Dry Zone variety
+:MahaDryZoneVariety a owl:Class ;
+    rdfs:label "Maha dry-zone variety"@en ;
+    rdfs:comment "DEFINED class. RiceVariety ⊓ ∃recommendedFor.{DryZone} ⊓ ∃suitedToSeason.{Maha}."@en ;
+    owl:equivalentClass [
+        owl:intersectionOf (
+            :RiceVariety
+            [ a owl:Restriction ; owl:onProperty :recommendedFor   ; owl:hasValue :DryZone ]
+            [ a owl:Restriction ; owl:onProperty :suitedToSeason ; owl:hasValue :Maha ]
+        )
+    ] .
+
+# Blast-affected plot
+:BlastAffectedPlot a owl:Class ;
+    rdfs:label "Blast-affected plot"@en ;
+    rdfs:comment "DEFINED class. PaddyPlot ⊓ ∃hasDisorder.{RiceBlast}."@en ;
+    owl:equivalentClass [
+        owl:intersectionOf (
+            :PaddyPlot
+            [ a owl:Restriction ;
+              owl:onProperty :hasDisorder ;
+              owl:hasValue :RiceBlast ]
+        )
+    ] .
+
+# High-risk dry-zone plot: dry zone AND at least one diagnosed disorder
+:HighRiskDryZonePlot a owl:Class ;
+    rdfs:label "High-risk dry-zone plot"@en ;
+    rdfs:comment "DEFINED class. PaddyPlot ⊓ ∃hasAgroZone.{DryZone} ⊓ ∃hasDisorder.Disorder."@en ;
+    owl:equivalentClass [
+        owl:intersectionOf (
+            :PaddyPlot
+            [ a owl:Restriction ; owl:onProperty :hasAgroZone  ; owl:hasValue :DryZone ]
+            [ a owl:Restriction ; owl:onProperty :hasDisorder ; owl:someValuesFrom :Disorder ]
+        )
+    ] .
+
+# Severe infestation: plot with severity Severe and at least one pest
+:SeverePestInfestation a owl:Class ;
+    rdfs:label "Severe pest infestation"@en ;
+    rdfs:comment "DEFINED class. PaddyPlot ⊓ ∃hasSeverity.{Severe} ⊓ ∃hasDisorder.Pest."@en ;
+    owl:equivalentClass [
+        owl:intersectionOf (
+            :PaddyPlot
+            [ a owl:Restriction ; owl:onProperty :hasSeverity  ; owl:hasValue :Severe ]
+            [ a owl:Restriction ; owl:onProperty :hasDisorder ; owl:someValuesFrom :Pest ]
+        )
+    ] .
+
+# Short-duration variety (duration ≤ 105 days) — primitive with a necessary restriction
+:ShortDurationVariety a owl:Class ;
+    rdfs:subClassOf :RiceVariety ,
+        [ a owl:Restriction ;
+          owl:onProperty :durationDays ;
+          owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+    rdfs:comment "Primitive subclass of RiceVariety (necessary condition only: has a recorded duration)."@en .
+
+#################################################################
+#  6. Value partitions  (closed sets of individuals + AllDifferent)
+#################################################################
+
+# Agro-ecological zone
+:DryZone          a owl:NamedIndividual, :AgroEcologicalZone ; rdfs:label "Dry zone"@en, "වියළි කලාපය"@si .
+:IntermediateZone a owl:NamedIndividual, :AgroEcologicalZone ; rdfs:label "Intermediate zone"@en, "අතරමැදි කලාපය"@si .
+:WetZone          a owl:NamedIndividual, :AgroEcologicalZone ; rdfs:label "Wet zone"@en, "තෙත් කලාපය"@si .
+
+:AgroEcologicalZone owl:equivalentClass [ owl:oneOf ( :DryZone :IntermediateZone :WetZone ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( :DryZone :IntermediateZone :WetZone ) .
+
+# Season
+:Maha a owl:NamedIndividual, :CultivationSeason ; rdfs:label "Maha"@en, "මහ කන්නය"@si .
+:Yala a owl:NamedIndividual, :CultivationSeason ; rdfs:label "Yala"@en, "යල කන්නය"@si .
+
+:CultivationSeason owl:equivalentClass [ owl:oneOf ( :Maha :Yala ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Maha :Yala ) .
+
+# Water
+:Rainfed        a owl:NamedIndividual, :WaterRegime ; rdfs:label "Rainfed"@en .
+:IrrigatedMajor a owl:NamedIndividual, :WaterRegime ; rdfs:label "Major irrigation"@en .
+:IrrigatedMinor a owl:NamedIndividual, :WaterRegime ; rdfs:label "Minor irrigation"@en .
+
+:WaterRegime owl:equivalentClass [ owl:oneOf ( :Rainfed :IrrigatedMajor :IrrigatedMinor ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Rainfed :IrrigatedMajor :IrrigatedMinor ) .
+
+# Soil
+:LowHumicGley      a owl:NamedIndividual, :SoilType ; rdfs:label "Low humic gley"@en .
+:RedYellowLatosol  a owl:NamedIndividual, :SoilType ; rdfs:label "Red-yellow latosol"@en .
+:Alluvial          a owl:NamedIndividual, :SoilType ; rdfs:label "Alluvial"@en .
+
+:SoilType owl:equivalentClass [ owl:oneOf ( :LowHumicGley :RedYellowLatosol :Alluvial ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( :LowHumicGley :RedYellowLatosol :Alluvial ) .
+
+# Growth stages + asymmetric precedes chain
+:Seedling          a owl:NamedIndividual, :GrowthStage ; rdfs:label "Seedling"@en .
+:Tillering         a owl:NamedIndividual, :GrowthStage ; rdfs:label "Tillering"@en .
+:PanicleInitiation a owl:NamedIndividual, :GrowthStage ; rdfs:label "Panicle initiation"@en .
+:Heading           a owl:NamedIndividual, :GrowthStage ; rdfs:label "Heading"@en .
+:Ripening          a owl:NamedIndividual, :GrowthStage ; rdfs:label "Ripening"@en .
+
+:GrowthStage owl:equivalentClass [ owl:oneOf ( :Seedling :Tillering :PanicleInitiation :Heading :Ripening ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Seedling :Tillering :PanicleInitiation :Heading :Ripening ) .
+
+:Seedling          :precedes :Tillering .
+:Tillering         :precedes :PanicleInitiation .
+:PanicleInitiation :precedes :Heading .
+:Heading           :precedes :Ripening .
+
+# Severity
+:Mild     a owl:NamedIndividual, :Severity ; rdfs:label "Mild"@en .
+:Moderate a owl:NamedIndividual, :Severity ; rdfs:label "Moderate"@en .
+:Severe   a owl:NamedIndividual, :Severity ; rdfs:label "Severe"@en .
+
+:Severity owl:equivalentClass [ owl:oneOf ( :Mild :Moderate :Severe ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( :Mild :Moderate :Severe ) .
+
+#################################################################
+#  7. Administrative geography (Sri Lanka) — transitive locatedIn
+#################################################################
+
+:NorthCentralProvince a owl:NamedIndividual, :Province ;
+    rdfs:label "North Central Province"@en, "උතුරු මැද පළාත"@si .
+:NorthWesternProvince a owl:NamedIndividual, :Province ;
+    rdfs:label "North Western Province"@en, "වයඹ පළාත"@si .
+:WesternProvince a owl:NamedIndividual, :Province ;
+    rdfs:label "Western Province"@en, "බස්නාහිර පළාත"@si .
+:SouthernProvince a owl:NamedIndividual, :Province ;
+    rdfs:label "Southern Province"@en, "දකුණු පළාත"@si .
+
+:AnuradhapuraDistrict a owl:NamedIndividual, :District ;
+    rdfs:label "Anuradhapura"@en ;
+    :locatedIn :NorthCentralProvince .
+:PolonnaruwaDistrict a owl:NamedIndividual, :District ;
+    rdfs:label "Polonnaruwa"@en ;
+    :locatedIn :NorthCentralProvince .
+:KurunegalaDistrict a owl:NamedIndividual, :District ;
+    rdfs:label "Kurunegala"@en ;
+    :locatedIn :NorthWesternProvince .
+:KalutaraDistrict a owl:NamedIndividual, :District ;
+    rdfs:label "Kalutara"@en ;
+    :locatedIn :WesternProvince .
+:HambantotaDistrict a owl:NamedIndividual, :District ;
+    rdfs:label "Hambantota"@en ;
+    :locatedIn :SouthernProvince .
+
+:NuwaragamPalathaEastDS a owl:NamedIndividual, :DSDivision ;
+    rdfs:label "Nuwaragam Palatha East DS"@en ;
+    :locatedIn :AnuradhapuraDistrict .
+:MedirigiriyaDS a owl:NamedIndividual, :DSDivision ;
+    rdfs:label "Medirigiriya DS"@en ;
+    :locatedIn :PolonnaruwaDistrict .
+:HoranaDS a owl:NamedIndividual, :DSDivision ;
+    rdfs:label "Horana DS"@en ;
+    :locatedIn :KalutaraDistrict .
+:TissamaharamaDS a owl:NamedIndividual, :DSDivision ;
+    rdfs:label "Tissamaharama DS"@en ;
+    :locatedIn :HambantotaDistrict .
+
+:NachchaduwaGN a owl:NamedIndividual, :GNDivision ;
+    rdfs:label "Nachchaduwa GN"@en ;
+    :locatedIn :NuwaragamPalathaEastDS .
+:GalamunaGN a owl:NamedIndividual, :GNDivision ;
+    rdfs:label "Galamuna GN"@en ;
+    :locatedIn :MedirigiriyaDS .
+:HoranaNorthGN a owl:NamedIndividual, :GNDivision ;
+    rdfs:label "Horana North GN"@en ;
+    :locatedIn :HoranaDS .
+:WirawilaGN a owl:NamedIndividual, :GNDivision ;
+    rdfs:label "Wirawila GN"@en ;
+    :locatedIn :TissamaharamaDS .
+
+[] a owl:AllDifferent ;
+   owl:distinctMembers (
+        :NorthCentralProvince :NorthWesternProvince :WesternProvince :SouthernProvince
+        :AnuradhapuraDistrict :PolonnaruwaDistrict :KurunegalaDistrict :KalutaraDistrict :HambantotaDistrict
+        :NuwaragamPalathaEastDS :MedirigiriyaDS :HoranaDS :TissamaharamaDS
+        :NachchaduwaGN :GalamunaGN :HoranaNorthGN :WirawilaGN
+   ) .
+
+#################################################################
+#  8. Rice varieties (RRDI / DOA named cultivars)
+#################################################################
+
+:Bg300 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "Bg 300"@en ;
+    :sinhalaName "බීජී 300" ;
+    :durationDays 90 ;
+    :yieldPotentialTPerHa 5.0 ;
+    :releaseYear "2000"^^xsd:gYear ;
+    :recommendedFor :DryZone, :IntermediateZone ;
+    :suitedToSeason :Maha, :Yala ;
+    :suitedToWater :IrrigatedMajor, :Rainfed ;
+    :resistantTo :RiceBlast .
+
+:Bg352 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "Bg 352"@en ;
+    :sinhalaName "බීජී 352" ;
+    :durationDays 105 ;
+    :yieldPotentialTPerHa 6.5 ;
+    :releaseYear "1992"^^xsd:gYear ;
+    :recommendedFor :WetZone, :IntermediateZone ;
+    :suitedToSeason :Maha, :Yala ;
+    :suitedToWater :Rainfed, :IrrigatedMinor ;
+    :resistantTo :BrownSpot .
+
+:Bg360 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "Bg 360"@en ;
+    :sinhalaName "බීජී 360" ;
+    :durationDays 105 ;
+    :yieldPotentialTPerHa 6.0 ;
+    :releaseYear "2006"^^xsd:gYear ;
+    :recommendedFor :WetZone ;
+    :suitedToSeason :Maha ;
+    :suitedToWater :Rainfed ;
+    :resistantTo :BacterialLeafBlight .
+
+:Bg94_1 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "Bg 94-1"@en ;
+    :sinhalaName "බීජී 94-1" ;
+    :durationDays 105 ;
+    :yieldPotentialTPerHa 5.5 ;
+    :releaseYear "1975"^^xsd:gYear ;
+    :recommendedFor :DryZone ;
+    :suitedToSeason :Maha ;
+    :suitedToWater :IrrigatedMajor ;
+    :resistantTo :YellowStemBorer .
+
+:At362 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "At 362"@en ;
+    :sinhalaName "ඒටී 362" ;
+    :durationDays 105 ;
+    :yieldPotentialTPerHa 6.2 ;
+    :releaseYear "2003"^^xsd:gYear ;
+    :recommendedFor :DryZone, :IntermediateZone ;
+    :suitedToSeason :Yala ;
+    :suitedToWater :IrrigatedMajor, :IrrigatedMinor ;
+    :resistantTo :BrownPlanthopper .
+
+:Bw267_3 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "Bw 267-3"@en ;
+    :sinhalaName "බීඩබ්ලිව් 267-3" ;
+    :durationDays 105 ;
+    :yieldPotentialTPerHa 5.8 ;
+    :releaseYear "1994"^^xsd:gYear ;
+    :recommendedFor :WetZone ;
+    :suitedToSeason :Maha, :Yala ;
+    :suitedToWater :Rainfed ;
+    :resistantTo :SheathBlight .
+
+:Ld365 a owl:NamedIndividual, :RiceVariety ;
+    rdfs:label "Ld 365"@en ;
+    :sinhalaName "එල්ඩී 365" ;
+    :durationDays 105 ;
+    :yieldPotentialTPerHa 5.4 ;
+    :releaseYear "2010"^^xsd:gYear ;
+    :recommendedFor :IntermediateZone, :WetZone ;
+    :suitedToSeason :Maha ;
+    :suitedToWater :Rainfed ;
+    :resistantTo :RiceLeafFolder .
+
+#################################################################
+#  9. Symptoms, disorders, treatments
+#################################################################
+
+:DiamondLeafLesion a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Diamond-shaped leaf lesion"@en ;
+    :sinhalaName "දියමන්ති හැඩයේ කොළ තුවාල" .
+:NeckRot a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Neck rot"@en ;
+    :sinhalaName "බෙල්ල කුණුවීම" .
+:Hopperburn a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Hopperburn"@en ;
+    :sinhalaName "කොළ දැවී යාම" .
+:WhiteEarHead a owl:NamedIndividual, :Symptom ;
+    rdfs:label "White ear head"@en ;
+    :sinhalaName "සුදු කරල්" .
+:RolledLeaf a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Rolled leaf"@en .
+:YellowingLeaf a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Yellowing leaf"@en .
+:WaterSoakedLesion a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Water-soaked leaf lesion"@en .
+:BrownCircularSpot a owl:NamedIndividual, :Symptom ;
+    rdfs:label "Brown circular leaf spot"@en .
+
+:RiceBlast a owl:NamedIndividual, :Disease ;
+    rdfs:label "Rice blast"@en, "පිපීම"@si ;
+    :scientificName "Magnaporthe oryzae" ;
+    :hasSymptom :DiamondLeafLesion, :NeckRot ;
+    :treatedWith :TricyclazoleSpray, :ResistantVarietyPractice, :AvoidExcessNitrogen .
+
+:BacterialLeafBlight a owl:NamedIndividual, :Disease ;
+    rdfs:label "Bacterial leaf blight"@en ;
+    :scientificName "Xanthomonas oryzae pv. oryzae" ;
+    :hasSymptom :WaterSoakedLesion, :YellowingLeaf ;
+    :treatedWith :CopperBactericide, :CleanSeedPractice .
+
+:BrownSpot a owl:NamedIndividual, :Disease ;
+    rdfs:label "Brown spot"@en ;
+    :scientificName "Bipolaris oryzae" ;
+    :hasSymptom :BrownCircularSpot, :YellowingLeaf ;
+    :treatedWith :MancozebSpray, :PotassiumSupplement .
+
+:SheathBlight a owl:NamedIndividual, :Disease ;
+    rdfs:label "Sheath blight"@en ;
+    :scientificName "Rhizoctonia solani" ;
+    :hasSymptom :WaterSoakedLesion ;
+    :treatedWith :HexaconazoleSpray, :WiderSpacingPractice .
+
+:BrownPlanthopper a owl:NamedIndividual, :Pest ;
+    rdfs:label "Brown planthopper"@en, "මහු කුරුමිණියා"@si ;
+    :scientificName "Nilaparvata lugens" ;
+    :hasSymptom :Hopperburn, :YellowingLeaf ;
+    :treatedWith :BuprofezinSpray, :AlternateWetDry, :AvoidExcessNitrogen .
+
+:YellowStemBorer a owl:NamedIndividual, :Pest ;
+    rdfs:label "Yellow stem borer"@en ;
+    :scientificName "Scirpophaga incertulas" ;
+    :hasSymptom :WhiteEarHead ;
+    :treatedWith :CartapHydrochloride, :PheromoneMassTrapping .
+
+:RiceLeafFolder a owl:NamedIndividual, :Pest ;
+    rdfs:label "Rice leaf folder"@en ;
+    :scientificName "Cnaphalocrocis medinalis" ;
+    :hasSymptom :RolledLeaf ;
+    :treatedWith :Chlorantraniliprole, :LightTrapping .
+
+:PaddyBug a owl:NamedIndividual, :Pest ;
+    rdfs:label "Paddy bug"@en, "හීන් වන්නා"@si ;
+    :scientificName "Leptocorisa oratorius" ;
+    :hasSymptom :WhiteEarHead ;
+    :treatedWith :NeemSeedExtract, :SynchronousPlanting .
+
+:NitrogenDeficiency a owl:NamedIndividual, :NutrientDeficiency ;
+    rdfs:label "Nitrogen deficiency"@en ;
+    :hasSymptom :YellowingLeaf ;
+    :treatedWith :UreaTopDressing .
+
+# Treatments
+:TricyclazoleSpray a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Tricyclazole foliar spray"@en ;
+    :doseKgPerHa 0.6 .
+:MancozebSpray a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Mancozeb foliar spray"@en ;
+    :doseKgPerHa 2.0 .
+:HexaconazoleSpray a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Hexaconazole spray"@en ;
+    :doseKgPerHa 0.8 .
+:CopperBactericide a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Copper bactericide"@en ;
+    :doseKgPerHa 1.0 .
+:BuprofezinSpray a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Buprofezin spray"@en ;
+    :doseKgPerHa 1.0 .
+:CartapHydrochloride a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Cartap hydrochloride"@en ;
+    :doseKgPerHa 1.0 .
+:Chlorantraniliprole a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Chlorantraniliprole"@en ;
+    :doseKgPerHa 0.15 .
+:NeemSeedExtract a owl:NamedIndividual, :ChemicalTreatment ;
+    rdfs:label "Neem seed kernel extract"@en .
+
+:TricyclazoleSpray :interactsWith :BuprofezinSpray .
+:MancozebSpray     :interactsWith :CopperBactericide .
+
+:ResistantVarietyPractice a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Plant a resistant variety"@en .
+:AvoidExcessNitrogen a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Avoid excess nitrogen at tillering"@en .
+:CleanSeedPractice a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Use certified clean seed"@en .
+:WiderSpacingPractice a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Wider plant spacing"@en .
+:AlternateWetDry a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Alternate wetting and drying"@en .
+:PheromoneMassTrapping a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Pheromone mass trapping"@en .
+:LightTrapping a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Light trapping"@en .
+:SynchronousPlanting a owl:NamedIndividual, :CulturalPractice ;
+    rdfs:label "Synchronous planting in the GN division"@en .
+
+:UreaTopDressing a owl:NamedIndividual, :FertilizerTreatment ;
+    rdfs:label "Urea top dressing"@en ;
+    :doseKgPerHa 50.0 .
+:PotassiumSupplement a owl:NamedIndividual, :FertilizerTreatment ;
+    rdfs:label "Muriate of potash supplement"@en ;
+    :doseKgPerHa 30.0 .
+
+#################################################################
+#  10. People and plots (application instances)
+#################################################################
+
+:SunilPerera a owl:NamedIndividual, :Farmer ;
+    :fullName "Sunil Perera" ;
+    :nicNumber "197512345V" ;
+    :phone "0771234567" ;
+    :cultivates :Plot_Nachchaduwa_01, :Plot_Nachchaduwa_02 .
+
+:KumariFernando a owl:NamedIndividual, :Farmer ;
+    :fullName "Kumari Fernando" ;
+    :nicNumber "198823456V" ;
+    :phone "0719876543" ;
+    :cultivates :Plot_Horana_01 .
+
+:RanjithSilva a owl:NamedIndividual, :Farmer ;
+    :fullName "Ranjith Silva" ;
+    :nicNumber "196634567V" ;
+    :cultivates :Plot_Wirawila_01, :Plot_Galamuna_01 .
+
+:NimalJayasuriya a owl:NamedIndividual, :AgriculturalOfficer ;
+    :fullName "Nimal Jayasuriya" ;
+    :nicNumber "197001234V" ;
+    :advises :SunilPerera, :RanjithSilva .
+
+# Dry-zone Anuradhapura plot with rice blast (⇒ BlastAffectedPlot, HighRiskDryZonePlot)
+:Plot_Nachchaduwa_01 a owl:NamedIndividual, :PaddyPlot ;
+    :plotCode "NCP-ANU-NACH-01" ;
+    :areaHectares 0.80 ;
+    :sowingDate "2025-11-12"^^xsd:date ;
+    :locatedIn :NachchaduwaGN ;
+    :hasAgroZone :DryZone ;
+    :grownInSeason :Maha ;
+    :hasSoil :LowHumicGley ;
+    :hasWaterRegime :IrrigatedMajor ;
+    :atGrowthStage :Heading ;
+    :growsVariety :Bg300 ;
+    :hasDisorder :RiceBlast ;
+    :hasSeverity :Moderate ;
+    :observedSymptom :DiamondLeafLesion, :NeckRot .
+
+# Adjacent plot with brown planthopper (⇒ SeverePestInfestation)
+:Plot_Nachchaduwa_02 a owl:NamedIndividual, :PaddyPlot ;
+    :plotCode "NCP-ANU-NACH-02" ;
+    :areaHectares 0.45 ;
+    :sowingDate "2025-11-10"^^xsd:date ;
+    :locatedIn :NachchaduwaGN ;
+    :hasAgroZone :DryZone ;
+    :grownInSeason :Maha ;
+    :hasSoil :LowHumicGley ;
+    :hasWaterRegime :IrrigatedMajor ;
+    :atGrowthStage :Tillering ;
+    :growsVariety :Bg94_1 ;
+    :hasDisorder :BrownPlanthopper ;
+    :hasSeverity :Severe ;
+    :observedSymptom :Hopperburn ;
+    :adjacentTo :Plot_Nachchaduwa_01 .
+
+# Wet-zone Kalutara plot — healthy, rainfed Bg 352
+:Plot_Horana_01 a owl:NamedIndividual, :PaddyPlot ;
+    :plotCode "WP-KAL-HOR-01" ;
+    :areaHectares 0.30 ;
+    :sowingDate "2025-10-20"^^xsd:date ;
+    :locatedIn :HoranaNorthGN ;
+    :hasAgroZone :WetZone ;
+    :grownInSeason :Maha ;
+    :hasSoil :Alluvial ;
+    :hasWaterRegime :Rainfed ;
+    :atGrowthStage :Tillering ;
+    :growsVariety :Bg352 .
+
+# Dry-zone Hambantota plot with stem borer
+:Plot_Wirawila_01 a owl:NamedIndividual, :PaddyPlot ;
+    :plotCode "SP-HAM-WIR-01" ;
+    :areaHectares 1.20 ;
+    :sowingDate "2025-11-01"^^xsd:date ;
+    :locatedIn :WirawilaGN ;
+    :hasAgroZone :DryZone ;
+    :grownInSeason :Maha ;
+    :hasSoil :RedYellowLatosol ;
+    :hasWaterRegime :IrrigatedMinor ;
+    :atGrowthStage :Ripening ;
+    :growsVariety :At362 ;
+    :hasDisorder :YellowStemBorer ;
+    :hasSeverity :Mild ;
+    :observedSymptom :WhiteEarHead .
+
+# Intermediate / Polonnaruwa plot with nitrogen deficiency
+:Plot_Galamuna_01 a owl:NamedIndividual, :PaddyPlot ;
+    :plotCode "NCP-POL-GAL-01" ;
+    :areaHectares 0.60 ;
+    :sowingDate "2025-11-08"^^xsd:date ;
+    :locatedIn :GalamunaGN ;
+    :hasAgroZone :IntermediateZone ;
+    :grownInSeason :Maha ;
+    :hasSoil :Alluvial ;
+    :hasWaterRegime :IrrigatedMajor ;
+    :atGrowthStage :Tillering ;
+    :growsVariety :Bg352 ;
+    :hasDisorder :NitrogenDeficiency ;
+    :hasSeverity :Moderate ;
+    :observedSymptom :YellowingLeaf .
+
+[] a owl:AllDifferent ;
+   owl:distinctMembers (
+        :SunilPerera :KumariFernando :RanjithSilva :NimalJayasuriya
+        :Plot_Nachchaduwa_01 :Plot_Nachchaduwa_02 :Plot_Horana_01 :Plot_Wirawila_01 :Plot_Galamuna_01
+        :Bg300 :Bg352 :Bg360 :Bg94_1 :At362 :Bw267_3 :Ld365
+        :RiceBlast :BacterialLeafBlight :BrownSpot :SheathBlight
+        :BrownPlanthopper :YellowStemBorer :RiceLeafFolder :PaddyBug :NitrogenDeficiency
+   ) .

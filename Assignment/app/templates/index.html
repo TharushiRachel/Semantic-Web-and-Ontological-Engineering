@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LankaPaddy Advisor</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">IT 5402 / IT 5422 · Application ontology demo</p>
+      <h1>LankaPaddy Advisor</h1>
+      <p class="lede">A Sri Lankan paddy advisory knowledge base. Variety recommendation, symptom diagnosis and treatment advice are answered by SPARQL over OWL — not by a black-box model.</p>
+    </div>
+    <dl class="stats" id="stats"></dl>
+  </header>
+
+  <nav>
+    <button class="tab on" data-tab="cq">Competency questions</button>
+    <button class="tab" data-tab="diag">Diagnose a plot</button>
+    <button class="tab" data-tab="rec">Recommend a variety</button>
+  </nav>
+
+  <main>
+    <section id="cq" class="panel on">
+      <h2>Competency questions</h2>
+      <p>These are the questions the ontology is designed to answer. Each button runs the SPARQL stored in <code>sparql/competency_queries.rq</code>.</p>
+      <div class="cq-grid">
+        {% for item in competency %}
+        <button class="cq" data-cq="{{ item.id }}">
+          <span>{{ item.id }}</span>
+          {{ item.title }}
+        </button>
+        {% endfor %}
+      </div>
+      <pre id="sparql" class="sparql hidden"></pre>
+      <div id="cq-table"></div>
+    </section>
+
+    <section id="diag" class="panel">
+      <h2>Diagnose from field symptoms</h2>
+      <p>Select one or more symptoms observed in the field. Matching uses <code>:hasSymptom</code> (inverse of <code>:indicates</code>).</p>
+      <form id="diag-form" class="chips"></form>
+      <button type="button" id="diag-run" class="primary">Run diagnosis</button>
+      <div id="diag-table"></div>
+    </section>
+
+    <section id="rec" class="panel">
+      <h2>Recommend a rice variety</h2>
+      <p>Defined-class style filter: variety recommended for a zone and suited to a season (and optionally a water regime).</p>
+      <form id="rec-form" class="form-row">
+        <label>Agro-ecological zone
+          <select name="zone">
+            <option>DryZone</option>
+            <option>IntermediateZone</option>
+            <option>WetZone</option>
+          </select>
+        </label>
+        <label>Season
+          <select name="season">
+            <option>Maha</option>
+            <option>Yala</option>
+          </select>
+        </label>
+        <label>Water regime
+          <select name="water">
+            <option value="">Any</option>
+            <option>Rainfed</option>
+            <option>IrrigatedMajor</option>
+            <option>IrrigatedMinor</option>
+          </select>
+        </label>
+        <button type="submit" class="primary">Recommend</button>
+      </form>
+      <div id="rec-table"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Tharushi Rachel · Semantic Web and Ontological Engineering · University of Moratuwa-style OWL application ontology. Open <code>LankaPaddyAdvisor.ttl</code> in Protégé and run HermiT to classify defined classes.</p>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
